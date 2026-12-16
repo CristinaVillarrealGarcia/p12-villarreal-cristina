@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Las peores películas</title>
+    <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/</link>
+    <description>Un blog sobre películas con muy malas críticas que, aun así, tienen su público.</description>
+    <language>es-es</language>
+    <lastBuildDate>Wed, 16 Dec 2026 19:45:00 +0100</lastBuildDate>
+    <atom:link href="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Peli</title>
+      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/1.html</link>
+      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/1.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:45:00 +0100</pubDate>
+      <description><![CDATA[<p>Resumen</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/1" alt="img1">]]></description>
+    </item>
+    <item>
+      <title>Peli2</title>
+      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2.html</link>
+      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 +0100</pubDate>
+      <description><![CDATA[<p>Resumen</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/2" alt="img2>]]></description>
+    </item>
+  </channel>
+</rss>
