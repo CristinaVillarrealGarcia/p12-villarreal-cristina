@@ -5,21 +5,21 @@
     <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/</link>
     <description>Un blog sobre películas con muy malas críticas que, aun así, tienen su público.</description>
     <language>es-es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:15:00 +0100</lastBuildDate>
     <atom:link href="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Peli</title>
-      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/1.html</link>
-      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/1.html</guid>
-      <pubDate>Wed, 16 Dec 2026 19:45:00 +0100</pubDate>
-      <description><![CDATA[<p>Resumen</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/1" alt="img1">]]></description>
+      <title>Manos: The Hands of Fate (1966): una película de terror con 1,7</title>
+      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-17-manos.html</link>
+      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-17-manos.html</guid>
+      <pubDate>Thu, 17 Dec 2026 17:15:00 +0100</pubDate>
+      <description><![CDATA[<p>Resumen con spoilers de Manos: The Hands of Fate (1966), la n.º 2 de las peor valoradas de IMDb.</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/2026-12-17-manos.jpg" alt="Cartel de la película Manos: The Hands of Fate, de 1966" width="300">]]></description>
     </item>
     <item>
-      <title>Peli2</title>
-      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2.html</link>
-      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2.html</guid>
-      <pubDate>Wed, 16 Dec 2026 19:30:00 +0100</pubDate>
-      <description><![CDATA[<p>Resumen</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/2" alt="img2>]]></description>
+      <title>Disaster Movie (2008): la peor valorada de IMDb</title>
+      <link>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-17-disaster-movie.html</link>
+      <guid>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-17-disaster-movie.html</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0100</pubDate>
+      <description><![CDATA[<p>Resumen con spoilers de Disaster Movie (2008), la película peor valorada de IMDb.</p><img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/2026-12-17-disaster-movie.jpg" alt="Cartel de la película Disaster Movie, de 2008" width="300">]]></description>
     </item>
   </channel>
 </rss>
