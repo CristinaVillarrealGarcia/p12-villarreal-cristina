@@ -2,11 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/</id>
   <title>Las peores películas</title>
-  <updated>2026-12-17T17:15:00+01:00</updated>
+  <updated>2026-12-23T12:00:00+01:00</updated>
   <author>
     <name>Cris</name>
   </author>
   <link href="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/atom.xml" rel="self" type="application/atom+xml"/>
+  <entry>
+    <id>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-23-birdemic.html</id>
+    <title>Birdemic: Shock and Terror (2010): los pájaros que parecen de cartón</title>
+    <updated>2026-12-23T12:00:00+01:00</updated>
+    <link href="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-23-birdemic.html"/>
+    <summary>Resumen con spoilers de Birdemic: Shock and Terror (2010), la n.º 3 de las peor valoradas de IMDb.</summary>
+    <content type="html">&lt;p&gt;Resumen con spoilers de Birdemic: Shock and Terror (2010), la n.º 3 de las peor valoradas de IMDb.&lt;/p&gt;&lt;img src="https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/img/2026-12-23-birdemic.jpg" alt="Cartel de la película Birdemic: Shock and Terror, de 2010" width="300"&gt;</content>
+  </entry>
   <entry>
     <id>https://cristinavillarrealgarcia.github.io/p12-villarreal-cristina/entradas/2026-12-17-manos.html</id>
     <title>Manos: The Hands of Fate (1966): una película de terror con 1,7</title>
